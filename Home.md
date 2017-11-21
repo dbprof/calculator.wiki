@@ -1,4 +1,4 @@
-CALCULATOR
+# CALCULATOR
 Калькулятор на Arduino.
 1. В наличии для прототипирования:
 * 1 х клавиатура 4x4 Membrane Switch Keypad
@@ -6,4 +6,3 @@ CALCULATOR
 * 1 х Arduino Uno
 2. Схема подключения:
 ![Схема подключения](https://github.com/dbprof/calculator/blob/master/calculator.png)
-
