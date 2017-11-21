@@ -5,4 +5,5 @@ CALCULATOR
 * 1 х ЖК-дисплей 1602 + 1602 LCD конвертор в IIC/I2C
 * 1 х Arduino Uno
 2. Схема подключения:
+![Схема подключения](https://github.com/dbprof/calculator/blob/master/calculator.png)
 
